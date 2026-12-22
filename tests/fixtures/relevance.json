@@ -1,0 +1,632 @@
+[
+ {
+  "query": "RAG AI Agent",
+  "synonyms": "Agent=에이전트=에이전틱, AI=인공지능",
+  "items": [
+   {
+    "title": "Exa – AI 에이전트와 RAG를 위한 신경망 검색 API",
+    "relevant": true
+   },
+   {
+    "title": "AI 에이전트는 왜 RAG가 필요한가…장기 기억이 만드는 성능 차이",
+    "relevant": true
+   },
+   {
+    "title": "AI 활용한 공격의 고도화, LLM과 RAG 활용해 대응한다",
+    "relevant": false
+   },
+   {
+    "title": "구글, '스스로 판단하고 재검색'하는 차세대 에이전틱 RAG 공개",
+    "relevant": true
+   },
+   {
+    "title": "NVIDIA Nemotron으로 검색 증강 생성(RAG) 에이전트 구축하기",
+    "relevant": true
+   },
+   {
+    "title": "폴라펄스, 금융권 대상 On-premise RAG·Enterprise AI Agent 협업 논의 본격화",
+    "relevant": true
+   },
+   {
+    "title": "[AW 베트남 2026] 빅웨이브에이아이, 제조 특화 AI Agent·‘BADA’ 선보인다",
+    "relevant": false
+   },
+   {
+    "title": "AI 에이전트 핵심은 '검색'…RAG 고도화 나선 기업들",
+    "relevant": true
+   },
+   {
+    "title": "기업 업무 자동화, AI 에이전트 넘어 '엔터프라이즈 오케스트레이션' 경쟁으로",
+    "relevant": false
+   },
+   {
+    "title": "미디어젠, 생성형 AI 검색 정확도 향상 특허 등록…에이전틱 RAG 기술 확보로 AI 에이전트·리걸 AI 사업 확대",
+    "relevant": true
+   },
+   {
+    "title": "RAG·AI 에이전트 앞세운 와이즈넛…국내 AI 시장 핵심주 될까",
+    "relevant": true
+   },
+   {
+    "title": "공공문서도 AI Agent로 읽는다…코그니텀 ‘DocuRAG’, 재경부 해커톤 과제 구현",
+    "relevant": true
+   },
+   {
+    "title": "[칼럼] ‘고성능 검색’에 머문 RAG의 한계, 이제는 ‘실행하는 AI 에이전트’를 논할 때",
+    "relevant": true
+   },
+   {
+    "title": "RAG와 안전 가드레일을 적용한 음성 에이전트 구축 가이드",
+    "relevant": true
+   },
+   {
+    "title": "Agentic Systems: Databricks AI로 RAG 앱 배포 및 평가",
+    "relevant": true
+   },
+   {
+    "title": "AI Agent 인사이트 & 액션: 트렌드 너머, 실전으로 가는 길",
+    "relevant": false
+   },
+   {
+    "title": "LLM·RAG·AI 에이전트 통합한 지능형 업무툴로 진화하는 ‘플로우 4.0’",
+    "relevant": true
+   },
+   {
+    "title": "새로운 NVIDIA Nemotron Vision, RAG, Guardrail 모델로 특화된 AI 에이전트 개발하기 - NVIDIA Technical Blog",
+    "relevant": true
+   },
+   {
+    "title": "KB라이프, ‘생성형 AI Agent 서비스’ 전사 오픈",
+    "relevant": false
+   },
+   {
+    "title": "Vertex AI Agent Builder 로 생성형 AI 환경 빌드하기",
+    "relevant": false
+   },
+   {
+    "title": "Show GN: Spring AI Playground – MCP·RAG·LLM 통합 실험 오픈소스",
+    "relevant": false
+   },
+   {
+    "title": "리랭킹을 통한 RAG 파이프라인 강화",
+    "relevant": false
+   },
+   {
+    "title": "[신년사] 이창수 올거나이즈 대표 \"에이전트 AI에 RAG 접목해 출시 예정 \"",
+    "relevant": true
+   },
+   {
+    "title": "SK하이닉스의 RAG 플랫폼 구축 및 성능 평가/분석 연구 사례",
+    "relevant": false
+   },
+   {
+    "title": "Amazon Titan Text Premier 모델 출시 – Amazon Bedrock 기반 검색 증강 생성 (RAG) 및 에이전트 기반 생성형 AI 앱 구축",
+    "relevant": true
+   },
+   {
+    "title": "메타빌드, 기능 강화 'LLaMON' 앞세워 AX 시장 공략",
+    "relevant": false
+   },
+   {
+    "title": "Agent Bricks Custom Agents 과 Agent Evaluation 발표",
+    "relevant": false
+   },
+   {
+    "title": "에이프리카, AI엑스포서 폐쇄망 환경 Private AI 통합 플랫폼 공개",
+    "relevant": false
+   },
+   {
+    "title": "\"다양한 지식 출처 찾아주는 'RAG 에이전트'가 게임 체인저될 것\"",
+    "relevant": true
+   },
+   {
+    "title": "KB라이프, '생성형 AI 에이전트' 구축…보험 상담·콘텐츠 제작",
+    "relevant": false
+   }
+  ]
+ },
+ {
+  "query": "저출산 정책",
+  "synonyms": "저출산=저출생=출산율, 정책=대책",
+  "items": [
+   {
+    "title": "국회도서관, OECD ‘한국 저출산·노동·가족정책’ 보고서 발간",
+    "relevant": true
+   },
+   {
+    "title": "국회도서관, OECD 한국 저출산·노동·가족정책 동향 소개",
+    "relevant": true
+   },
+   {
+    "title": "[시티&로컬] 저출산 정책 돌아본 서울시…난임·육아 지원 확대 外",
+    "relevant": true
+   },
+   {
+    "title": "출산율 넘어 '삶의 질·지속가능성' 확보…'인구의 판'을 바꾸다",
+    "relevant": true
+   },
+   {
+    "title": "저출산 대책 확 바뀐다…정부, 출산율 넘어 '삶의 질' 중심 인구정책 대전환",
+    "relevant": true
+   },
+   {
+    "title": "대만, 출산휴가 14주·육아휴직 9세까지 확대… 저출산 정책의 전환점",
+    "relevant": true
+   },
+   {
+    "title": "서울시 저출산 정책 성과는",
+    "relevant": true
+   },
+   {
+    "title": "저출산 대책 해외사례, 한국과 뭐가 다를까",
+    "relevant": true
+   },
+   {
+    "title": "인구정책 체계 개편, 저출산·고령사회기본법→인구전략기본법 국회 통과",
+    "relevant": true
+   },
+   {
+    "title": "“낳아도 괜찮은 사회로”…2026년 저출산 정책, 무엇이 달라지나",
+    "relevant": true
+   },
+   {
+    "title": "저출산 대책 쏟아졌지만…\"애 키우기엔 돈도 시간도 부족하다\"",
+    "relevant": true
+   },
+   {
+    "title": "합계출산율 0.721명 바닥 찍고 0.799명까지 올랐다…반등을 제도로 굳히는 조건",
+    "relevant": true
+   },
+   {
+    "title": "[중앙시평] 저출산 정책 실패, 청년 실업에 반복해선 안 된다",
+    "relevant": true
+   },
+   {
+    "title": "저출산고령사회위→인구전략위 확대·개편…“인구정책 컨트롤타워 강화”",
+    "relevant": true
+   },
+   {
+    "title": "육아 근로자 보험료 부담 완화…4월 '저출산 극복 지원 3종 세트' 시행",
+    "relevant": true
+   },
+   {
+    "title": "[비바100] 기꺼이 아이 낳고 키우는 나라로… 저출산 정책 틀을 바꿔라",
+    "relevant": true
+   },
+   {
+    "title": "이슈) 저출산 고령화, 국가 소멸 위기 심화…26년 초유의 정책 해법 촉구",
+    "relevant": true
+   },
+   {
+    "title": "‘인구정책’에서 ‘인구전략’으로 저출산정책 전환해야",
+    "relevant": true
+   },
+   {
+    "title": "국민 90% “저출산 정책 효과 없다”… 미혼 남녀 40%는 “결혼 생각 없어”",
+    "relevant": true
+   },
+   {
+    "title": "올해 저출산·고령화 대응에 100조 7000억 원 투입…성과기반 운영",
+    "relevant": true
+   },
+   {
+    "title": "[저출산 대책-91] “돈으로 저출산 해결하려는 생각 버려야”",
+    "relevant": true
+   },
+   {
+    "title": "아이 세살까지 재택근무 허용…한국출산율 2배, 일본 이렇다",
+    "relevant": true
+   },
+   {
+    "title": "인천, 저출산 극복 선두에 서다! 출생아 수 증가율 전국 1위",
+    "relevant": true
+   },
+   {
+    "title": "저출산위 ‘인구 비상사태’ 선언…저출생 종합 대책 발표",
+    "relevant": true
+   },
+   {
+    "title": "일·가정 양립 지원만으론 부족…저출산 해결 위해 ‘가족 가치’ 높여야",
+    "relevant": true
+   },
+   {
+    "title": "[‘돈 다발’ 인구정책, ‘제로섬 게임’ 악순환] “저출산 극복” 해외 사례",
+    "relevant": true
+   },
+   {
+    "title": "저출산 정책 실패 원인과 대책은?...키워드로 본 '저출산'",
+    "relevant": true
+   },
+   {
+    "title": "가정·진단·해법 잘못된 '저출산 정책'…4차 산업 혁명 '돌파구'",
+    "relevant": true
+   },
+   {
+    "title": "[다산칼럼] 저출산 극복, 독일을 보라",
+    "relevant": true
+   },
+   {
+    "title": "⑦ \"가장 실효성 없는 저출산 정책\" 물어보니…1위 '동성애 대책 강화'",
+    "relevant": true
+   }
+  ]
+ },
+ {
+  "query": "생성형 AI 규제",
+  "synonyms": "",
+  "items": [
+   {
+    "title": "日, AI로 복제한 유명인 목소리·사진 무단 상업이용 규제 추진",
+    "relevant": true
+   },
+   {
+    "title": "글로벌 AI 규제 변수 속 韓 통신 3사 'AIDC 속도전'[AI 간판 단 통신사②]",
+    "relevant": false
+   },
+   {
+    "title": "한국, 오늘부터 세계 최초로 AI 규제 시작",
+    "relevant": true
+   },
+   {
+    "title": "[대구논단] 생성형 AI 규제 동향과 청소년 교육의 과제",
+    "relevant": true
+   },
+   {
+    "title": "美FDA, 생성형 의료AI 규제 검토…韓 기업 촉각",
+    "relevant": true
+   },
+   {
+    "title": "한국소비자원, 화장품 중소기업 제품 안전관리 강화... AI 광고·해외 규제 대응 제시",
+    "relevant": false
+   },
+   {
+    "title": "노르웨이, 13살 이하 초등생 생성형 AI 금지",
+    "relevant": true
+   },
+   {
+    "title": "미국 AI 국가 정책의 주요 내용과 시사점",
+    "relevant": false
+   },
+   {
+    "title": "생성형 AI 의료기기 시대 성큼…식약처, 허가 넘어 ‘거버넌스’로 규제 확장",
+    "relevant": true
+   },
+   {
+    "title": "EU, 챗GPT에 최고 강도 규제…생성형 AI로는 처음",
+    "relevant": true
+   },
+   {
+    "title": "[외신] 美, AI 의료기기 규제 첫 설계…'자율성'·'오답 위해' 위험 구분",
+    "relevant": true
+   },
+   {
+    "title": "[단독] 금융위, 시중은행 '생성형 AI' 도입 빗장푼다...'망분리 규제' 전면 재검토",
+    "relevant": true
+   },
+   {
+    "title": "[AI 기본법 ②] 생성형 AI 어디까지 규제되나...방미통위 '법령 가이드' 공개",
+    "relevant": true
+   },
+   {
+    "title": "구글, 美 AI 규제 청사진 제시…\"과잉 규제도 무규제도 안 된다\"",
+    "relevant": true
+   },
+   {
+    "title": "영국·캘리포니아, AI 규제 확대…감사·계약까지 책임 기준 적용",
+    "relevant": true
+   },
+   {
+    "title": "국내외 AI 규제, 2026년 하반기 분수령: EU AI Act의 새로운 국면과 AI기본법 시행령 개정",
+    "relevant": true
+   },
+   {
+    "title": "딥페이크·청소년 보호 꺼낸 구글…AI 규제 대응 빨라졌다",
+    "relevant": true
+   },
+   {
+    "title": "[유미's 픽] \"AI 규제 시장 열린다\"…새 먹거리 찾는 로펌, TMT 조직 확대 속도전",
+    "relevant": false
+   },
+   {
+    "title": "AI 기본법 시행과 그 시사점",
+    "relevant": true
+   },
+   {
+    "title": "금융사 '생성형 AI' 규제 특례 쏟아진다…챗봇·업무지원 다각도 활용",
+    "relevant": true
+   },
+   {
+    "title": "유럽의회, 딥페이크 음란 이미지 생성 AI 규제 착수",
+    "relevant": true
+   },
+   {
+    "title": "은행권 '역차별' 의견도···\"생성형 AI 규제 예외 속도내야\" [망분리, 규제 vs 자율②]",
+    "relevant": true
+   },
+   {
+    "title": "중국, AI 규제 강화 추세 나서나... 다만 실효성은 아직 '불확실'",
+    "relevant": true
+   },
+   {
+    "title": "AI 기본법: '세계 최초 시행' 인공지능 기본법은 무엇이고, 내게 미칠 영향은?",
+    "relevant": true
+   },
+   {
+    "title": "세계 최초 시행된 AI기본법, 규제 or 지원?",
+    "relevant": true
+   },
+   {
+    "title": "EU보다 먼저 전면 시행한 韓 AI 규제…무엇이 다를까",
+    "relevant": true
+   },
+   {
+    "title": "AI기본법 시행에 따른 쟁점과 과제",
+    "relevant": true
+   },
+   {
+    "title": "생성형 AI의 국제 규제 동향",
+    "relevant": true
+   },
+   {
+    "title": "[기고] 생성형 AI 규제는 시장의 경쟁을 촉진하는가",
+    "relevant": true
+   },
+   {
+    "title": "신뢰할 수 있는 AI 구현을 위한 규제의 필요성",
+    "relevant": true
+   }
+  ]
+ },
+ {
+  "query": "전기차 보조금",
+  "synonyms": "전기차=EV, 보조금=지원금",
+  "items": [
+   {
+    "title": "美 민주당 의회 장악에도 전기차 보조금 부활 기대 낮아…리비안·루시드 “지원 없이 생존”",
+    "relevant": true
+   },
+   {
+    "title": "\"전기차 사려는데 보조금 없다\" 익산시의회, 지원 확대 촉구",
+    "relevant": true
+   },
+   {
+    "title": "친환경 도시 외치며 '전기차 보조금'엔 인색한 익산시…인구 비슷 여수시 '반 토막' 이하",
+    "relevant": true
+   },
+   {
+    "title": "중국산 전기차 보조금 수혜 확대…국내생산세액공제 입법 논의 골든타임 [안방 흔드는 中 공습]",
+    "relevant": true
+   },
+   {
+    "title": "김선남 익산시의원 “전기차 구매보조금 확대해야”…실제 수요 반영 촉구",
+    "relevant": true
+   },
+   {
+    "title": "전기차 보조금 내년부터 기준 강화…연말 할인이 찬스 By EBN",
+    "relevant": true
+   },
+   {
+    "title": "미국 전기차 보조금 부활로 'K배터리' 반등 속도도 붙을까",
+    "relevant": true
+   },
+   {
+    "title": "경기도의회 오민용 의원, “전기차 보조금 혼선, 예산 아닌 제도로 풀어야”",
+    "relevant": true
+   },
+   {
+    "title": "[산경칼럼] 국내 전기차 시장의 마지막 보루, '중고가 프리미엄'만 남았다",
+    "relevant": false
+   },
+   {
+    "title": "\"전기차 보조금만으론 한계\"…충전·중고차 시장 손질해야",
+    "relevant": true
+   },
+   {
+    "title": "이석주 전남광주통합특별시의원, “전기차 보조금, 시․군비 부족에 시민들 발만 동동”",
+    "relevant": true
+   },
+   {
+    "title": "“전기차 보조금은 있는데 돈이 없다”…지방비 부족에 시민만 발 동동",
+    "relevant": true
+   },
+   {
+    "title": "전기차 대중화, 보조금 다음은 충전·AS…\"배터리 제도도 손질해야\"",
+    "relevant": true
+   },
+   {
+    "title": "보조금만으론 부족 … 車기자협회, 전기차 대중화 이후 과제 짚었다",
+    "relevant": true
+   },
+   {
+    "title": "[이호근의 모빌리티인사이트] 수소차 키운다면서 '보조금·충전소' 줄인다고?",
+    "relevant": false
+   },
+   {
+    "title": "전기차 지금 사면 손해? 내년 보조금 반토막, 아이오닉·테슬라는?",
+    "relevant": true
+   },
+   {
+    "title": "\"지금 사도 8개월 걸려\"…불티나게 팔린 '가성비 車' 정체 [최수진의 모빌리티톡]",
+    "relevant": false
+   },
+   {
+    "title": "내년 전기차 보조금 역대 최대…첨단산업 전력·용수 공급엔 1.9조",
+    "relevant": true
+   },
+   {
+    "title": "경기도의회 오민용 의원, 전기차 보조금 제도 개선 촉구",
+    "relevant": true
+   },
+   {
+    "title": "[단독] 또 ‘보조금 무혈입성’…창청자동차, 한국법인 설립 착수 [안방 흔드는 中 공습]",
+    "relevant": true
+   },
+   {
+    "title": "\"전기차 보조금만으론 한계\"…충전·전기료·중고차 제도 개선해야",
+    "relevant": true
+   },
+   {
+    "title": "전기차 충전소에 PHEV까지 몰리나···급속충전 인프라 새 변수",
+    "relevant": false
+   },
+   {
+    "title": "\"전기차 보급, 보조금 중심에서 산업 전환 관점으로 접근해야\"",
+    "relevant": true
+   },
+   {
+    "title": "이석주 전남광주통합특별시의원, 전기차 보조금 지원 사각지대 해소 촉구",
+    "relevant": true
+   },
+   {
+    "title": "[블루웨이브 청구서③] 정의선 현대차그룹 미국 35조 투자 '블루웨이브' 올라탄다, 관세 인하·전기차보조금 부활 기대 '파란불'",
+    "relevant": true
+   },
+   {
+    "title": "[전기차는 달리는데, 충전은 멈췄다] ④ 전기차 보조금 전용 검토…관건은 ‘급속’ 충전 예산",
+    "relevant": true
+   },
+   {
+    "title": "경기도의회 오민용 의원, “보조금 통로 넘어… 경기도만의 미래차 역할 찾아야”",
+    "relevant": false
+   },
+   {
+    "title": "[2027예산] 전기차 43만대에 보조금…한전에 첫 현금출자 5천억",
+    "relevant": true
+   },
+   {
+    "title": "전기차 보조금 체계 '지자체 30% 매칭' 등 전반 조정 검토",
+    "relevant": true
+   },
+   {
+    "title": "전기차 '4대 중 1대' 대중화 원년…\"보조금 더 잘 쓰는 방향 고민해야\"",
+    "relevant": true
+   }
+  ]
+ },
+ {
+  "query": "AI 에이전트",
+  "synonyms": "에이전트=agent=에이전틱, AI=인공지능",
+  "items": [
+   {
+    "title": "스스로 쇼핑·채팅방 관리 가능…정부 내달 출시 ‘모두의 AI’ 긴장",
+    "relevant": true
+   },
+   {
+    "title": "[안광섭 AI 진테제] 에이전트가 예약하고 결제...기록은 남는다",
+    "relevant": true
+   },
+   {
+    "title": "와이즈넛, 3분기 누적 흑자전환…“AI 에이전트 매출 비중 절반 넘어”",
+    "relevant": true
+   },
+   {
+    "title": "와이즈넛, 3분기 흑자전환…AI 에이전트 매출 비중 53.1%",
+    "relevant": true
+   },
+   {
+    "title": "와이즈넛, 3분기 영업익 16억…AI 에이전트가 매출 절반 넘겨",
+    "relevant": true
+   },
+   {
+    "title": "[AI픽] 네이버, 카페 속 숨은 정보 찾아주는 AI 에이전트 선보인다",
+    "relevant": true
+   },
+   {
+    "title": "네이버, 카페에 AI 에이전트 도입… 검색 안 되던 댓글 속 정보 찾아준다",
+    "relevant": true
+   },
+   {
+    "title": "네이버, 카페에 AI 에이전트 도입⋯\"카페 속 숨은 정보 AI로 찾아준다\"",
+    "relevant": true
+   },
+   {
+    "title": "\"AI가 배운 지식·스킬 조직 전체가 쓴다\"…'스톰 에이전트' 공개 - 머니투데이",
+    "relevant": true
+   },
+   {
+    "title": "[중국 특징주] 中 국심과기, 전략적 파트너와 AI 에이전트 전용 칩 공동 개발",
+    "relevant": true
+   },
+   {
+    "title": "페르소나AI, 국민성장펀드 150억 투자 유치… AI 에이전트 사업 속도",
+    "relevant": true
+   },
+   {
+    "title": "페르소나AI, 국민성장펀드 통해 150억 투자 유치…AI 에이전트 사업 성장 가속화",
+    "relevant": true
+   },
+   {
+    "title": "페르소나AI, 국민성장펀드서 150억 투자 유치…성장 기반 확보",
+    "relevant": false
+   },
+   {
+    "title": "\"AI 사원 늘어나는데\"…식품업계, 혁신 이면 보안·오류 '숙제'",
+    "relevant": true
+   },
+   {
+    "title": "재경부 전략경제자문단, AI에이전트 커머스 현장 점검",
+    "relevant": true
+   },
+   {
+    "title": "[게시판] 전략경제자문단 AI 에이전트 커머스 분과, 현장서 회의",
+    "relevant": true
+   },
+   {
+    "title": "재경부 자문단, AI에이전트 대리행위 책임·법제도 정비 논의",
+    "relevant": true
+   },
+   {
+    "title": "KB, 직원 AI 에이전트를 고객 창구로…그룹 공동 ‘GenAI 2.0’ 시동",
+    "relevant": true
+   },
+   {
+    "title": "네이버 카페에 AI 에이전트 도입...3개 카페서 베타 테스트 진행",
+    "relevant": true
+   },
+   {
+    "title": "AI 에이전트 시대, 인간과 디지털 노동자의 공존 방법",
+    "relevant": true
+   },
+   {
+    "title": "[진단] “불 붙은 비서 전쟁”… 네이버 vs 카카오, ‘개인용 AI 에이전트’ 격돌",
+    "relevant": true
+   },
+   {
+    "title": "네이버, 카페 게시글·댓글 읽는 ‘AI 에이전트’ 도입…회원 등급 따라 답변 정보도 달라진다",
+    "relevant": true
+   },
+   {
+    "title": "AI 에이전트 시대 표준화 해법 모색…KACI, 26일 워크숍 개최",
+    "relevant": true
+   },
+   {
+    "title": "ST, AI 에이전트로 STM32 개발 혁신…코드 생성 토큰 사용량 15분의 1로 줄였다",
+    "relevant": true
+   },
+   {
+    "title": "ZTE '디지털 직원' 80여 명 투입...현업 파고든 中 AI 에이전트-Xinhua",
+    "relevant": true
+   },
+   {
+    "title": "와이즈넛, AI 에이전트 매출 비중 53.1%로 절반 넘어...3분기 누적 흑자전환",
+    "relevant": true
+   },
+   {
+    "title": "세일즈포스, ‘태블로 스튜디오’ 출시...AI 에이전트가 대시보드 구성",
+    "relevant": true
+   },
+   {
+    "title": "풀무원, 임직원이 직접 ‘AI 에이전트’ 만든다…‘AX 해커톤’으로 업무 혁신 가속",
+    "relevant": true
+   },
+   {
+    "title": "[ET단상] AI 에이전트 시대, 기업의 속도를 결정하는 것은 '엔진'이 아닌 '브레이크'",
+    "relevant": true
+   },
+   {
+    "title": "[AI리더의 서가] AI 에이전트와 스프링 배치를 활용한 배치 엔지니어링",
+    "relevant": true
+   }
+  ]
+ }
+]
