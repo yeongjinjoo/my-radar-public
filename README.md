@@ -30,6 +30,17 @@ npm start
 
 공개판의 테스트 39개에서 검색어 해석, 전달 주기, 원문 중복, 자료원 응답 처리와 네트워크 경계를 확인했습니다. [관련성 평가](tests/relevance.test.mjs)는 저장된 제목 표본으로 규칙의 한계를 살핍니다. 이 결과는 실제 검색 서비스 전체의 품질 보장이 아닙니다. 의미가 같아도 표현이 다르면 누락될 수 있고 일부 자료원은 실제 키를 이용한 별도 검증이 필요합니다.
 
+## 함께 정리한 알림·개인화 예제
+
+아래 예제는 각각 독립적으로 실행합니다. My Radar 본체에 실시간 철도 조회나 메일 발송 기능을 추가한 것은 아닙니다.
+
+| 예제 | 공통으로 다루는 문제 | 실행 |
+|---|---|---|
+| [오늘쓸모](examples/briefing) | 사용자 조건에 맞는 콘텐츠와 대체 선택 | `python examples/briefing/briefing.py` |
+| [자리봄](examples/rail-alert) | 조건·시간 경계·중복 알림 | `node --test examples/rail-alert/tests/rail.test.js` |
+
+[자리봄 웹 체험](https://yeongjinjoo.github.io/data-analysis-studio/demos/rail-alert/)은 내장 시간표와 모의 좌석만 사용합니다. 비공개 Windows 원본과 개인 운영 설정은 공개 통합에 포함하지 않았습니다.
+
 ---
 
 [전체 포트폴리오](https://github.com/yeongjinjoo)

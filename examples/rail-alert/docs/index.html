@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자리봄 · KTX 빈자리 알림</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="qrcode.js"></script>
+<script defer src="timetable.js"></script>
+<script defer src="stations.js"></script>
+<script defer src="rail.js"></script>
+<script defer src="main.js"></script>
+</head>
+<body><div style="background:#123952;color:white;padding:9px 15px;text-align:center;font:14px system-ui">공개 체험판 · 열차를 찾고 모의 알림 시작을 눌러 보세요. 실시간 조회와 휴대폰 전송은 지원하지 않습니다.</div>
+<header><nav>
+  <strong class="brand"><span class="mark"><i></i><i></i><i></i></span>자리봄</strong>
+  <button id="switchProfile" hidden title="프로필 전환"></button>
+  <button id="remote" hidden>휴대폰 여정 변경</button>
+  <button hidden id="phone">휴대폰 알림 설정</button>
+  <button id="history"><span data-icon="bell"></span>알림 기록<span id="count" hidden></span></button>
+  <button class="book">코레일 예매<span data-icon="out"></span></button>
+</nav></header>
+<main>
+  <form id="search">
+    <h2>여정 설정</h2>
+    <div class="stations">
+      <label>출발역<input id="from" value="포항" required autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="stations" aria-expanded="false"></label>
+      <button type="button" id="reverse" aria-label="출발역과 도착역 바꾸기" data-icon="swap"></button>
+      <label>도착역<input id="to" value="서울" required autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="stations" aria-expanded="false"></label>
+      <div id="stations" role="listbox" aria-label="역 선택" hidden></div>
+    </div>
+    <small class="hint">지하철역은 대체역 검색 시 직접 입력하세요.</small>
+    <label>가는 날<input type="date" id="date" required></label>
+    <label>출발 시간대</label>
+    <div class="times"><input aria-label="출발 시작" id="earliest" type="time" value="15:00" required><span>–</span><input aria-label="출발 마감" id="latest" type="time" value="20:00" required></div>
+    <label>도착 시간대</label>
+    <div class="times"><input aria-label="도착 시작" id="arriveFrom" type="time" value="17:00" required><span>–</span><input aria-label="도착 마감" id="arriveBy" type="time" value="23:00" required></div>
+    <div class="seatPreference"><span id="preferenceTitle">좌석 위치</span>
+      <select id="preference" aria-labelledby="preferenceTitle" aria-describedby="seatHint">
+        <option value="any">상관없음</option>
+        <option value="window">창가석 우선 (A·D)</option>
+        <option value="aisle">복도석 우선 (B·C)</option>
+      </select>
+    </div>
+    <small id="seatHint" hidden>일반실 2+2 배열 기준입니다. 번호가 없으면 ‘위치 미확인’으로 알림을 보냅니다.</small>
+    <label class="toggle">대체역 함께 찾기<input id="expand" type="checkbox" checked><i></i></label>
+    <p id="nearby" aria-live="polite"></p>
+    <button type="button" id="editNearby" aria-haspopup="dialog">반경 · 대체역 선택<span aria-hidden="true">›</span></button>
+    <p id="invalid" role="alert" hidden></p>
+    <button class="primary" type="submit"><span data-icon="search"></span>열차 찾기</button>
+    <small>열차 승하차 시각 기준입니다. 표시 거리는 직선거리이며 역까지 이동 시간은 별도입니다.</small>
+  </form>
+  <section>
+    <div class="trip">
+      <div class="land" aria-hidden="true"><i class="sun"></i><i class="ridge back"></i><i class="ridge front"></i>
+        <div class="viaduct"></div><div class="train"><span></span><i></i><i></i><i></i></div>
+      </div>
+      <div class="summary"><div id="tripdate"></div><h1 id="route"></h1><div id="range"></div></div>
+    </div>
+    <div class="monitor">
+      <div class="state"><div class="status"><i></i><b id="status">시간표 조회</b></div>
+        <p id="note" role="status"></p></div>
+      <button class="primary" id="watch"><span data-icon="bell"></span><span id="watchText">모의 알림 시작</span></button>
+    </div>
+    <div class="extra"><span id="delivery" role="status"></span><button id="show" hidden>조회 창 보기</button><button id="compare" aria-haspopup="dialog">빈 좌석 비교</button><button id="demo" hidden>알림 체험</button></div>
+    <div id="flash" role="status" hidden></div>
+    <div class="listhead">
+      <div class="tabs" id="tabs">
+        <button data-filter="all" aria-pressed="true">전체 <span></span></button>
+        <button data-filter="direct" aria-pressed="false">지정 구간 <span></span></button>
+        <button data-filter="alt" aria-pressed="false">대체 구간 <span></span></button>
+      </div>
+      <select id="order" aria-label="정렬"><option value="original">지정 구간 우선</option><option value="depart">출발 빠른 순</option><option value="arrive">도착 빠른 순</option></select>
+    </div>
+    <div id="results"></div>
+    <button id="more" hidden>열차 더 보기</button>
+    <footer>후보는 코레일 2026. 11. 1. 시행 KTX 시간표 기준입니다. 알림을 켜면 네이버 지도에서 세 구간씩 확인합니다. 조회 창을 닫거나 PC가 절전 모드에 들어가면 확인할 수 없습니다.</footer>
+  </section>
+</main>
+<dialog id="seatDialog" aria-labelledby="seatTitle">
+  <div class="dialogtop"><h2 id="seatTitle">빈 좌석 비교</h2><button id="closeSeats" data-icon="close" aria-label="닫기"></button></div>
+  <p>예매 화면에서 직접 확인한 일반실 빈자리를 입력하세요. 한 열에 네 좌석인 경우에만 사용하세요.</p>
+  <label for="seatList">호차와 좌석 번호</label>
+  <input id="seatList" placeholder="예) 5호차 7A 7B / 6호차 12D" maxlength="1500" autocomplete="off" spellcheck="false">
+  <small>창가 A·D　/　복도 B·C</small>
+  <output id="seatOrder" for="seatList" aria-live="polite"></output>
+  <small>입력한 좌석만 비교합니다. 예약이나 알림 전송은 하지 않습니다.</small>
+</dialog>
+<dialog id="area" aria-labelledby="areaTitle">
+  <div class="dialogtop"><h2 id="areaTitle">주변 KTX 역 선택</h2><button id="closeArea" data-icon="close" aria-label="닫기"></button></div>
+  <p>거리와 직통편 수를 고려해 양쪽 최대 3곳씩 추천합니다. 필요한 역을 더 선택하거나 제외하세요.</p>
+  <div class="areas">
+    <section aria-labelledby="fromTitle">
+      <div class="areaHead"><h3 id="fromTitle"></h3><select id="fromRadius" aria-label="출발역 반경"></select></div>
+      <div id="fromChoices" class="choices"></div>
+    </section>
+    <section aria-labelledby="toTitle">
+      <div class="areaHead"><h3 id="toTitle"></h3><select id="toRadius" aria-label="도착역 반경"></select></div>
+      <div id="toChoices" class="choices"></div>
+    </section>
+  </div>
+  <small>입력한 역이 KTX 정차역이면 항상 포함합니다. 선택한 시간대 전후 10분까지 직통편이 있는 역을 보여주며, 알림은 설정한 시간 안에만 보냅니다.</small>
+  <div class="areaFoot"><button id="recommend">자동 추천</button><span id="areaCount" role="status"></span><button id="applyArea" class="primary">선택 적용</button></div>
+</dialog>
+<dialog id="phoneSetup">
+  <div class="dialogtop"><h2>휴대폰 알림 설정</h2><button data-icon="close" aria-label="닫기"></button></div>
+  <ol>
+    <li>휴대폰에 <b>ntfy</b> 앱을 설치하고 알림을 허용하세요.</li>
+    <li>휴대폰 카메라로 QR 코드를 읽어 주제 이름을 복사하세요.</li>
+    <li>ntfy 앱에서 <b>＋</b>를 누르고 주제 이름을 붙여 넣어 구독하세요. 서버는 ntfy.sh입니다.</li>
+  </ol>
+  <canvas id="qr" role="img" aria-label="개인 알림 주제 이름 QR 코드" hidden></canvas>
+  <input id="topic" readonly aria-label="개인 알림 주제" value="공개판에서 비활성화">
+  <small>주제를 아는 사람은 알림을 읽거나 보낼 수 있습니다. 다른 사람과 공유하지 마세요.</small>
+  <p>빈자리를 찾으면 구간, 탑승일, 시각, 열차 정보와 확인된 좌석 번호가 ntfy.sh를 거쳐 전송됩니다.</p>
+  <label class="toggle">휴대폰으로도 받기<input type="checkbox" id="push" checked><i></i></label>
+  <button class="primary" id="test">테스트 알림 보내기</button>
+  <p id="receipt" role="status"></p>
+</dialog>
+<dialog id="notifications">
+  <div class="dialogtop"><h2>알림 기록</h2><button data-icon="close" aria-label="닫기"></button></div>
+  <div id="entries"></div>
+</dialog>
+</body></html>

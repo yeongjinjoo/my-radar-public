@@ -1,0 +1,6 @@
+{
+  "name": "rail-alert-example",
+  "private": true,
+  "type": "commonjs",
+  "scripts": { "test": "node --test tests/rail.test.js" }
+}

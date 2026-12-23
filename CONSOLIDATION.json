@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-23",
+  "sources": [
+    {
+      "source": "today-sense-public",
+      "original_commit": "7d7820a9a4111e4d27adde7c844daaf2186975c6",
+      "path": "examples/briefing"
+    },
+    {
+      "source": "jaribom",
+      "original_commit": "688402211bb12ee9690abe8ca51bdaecde2d2639",
+      "path": "examples/rail-alert"
+    }
+  ],
+  "private_sources_published": false
+}
